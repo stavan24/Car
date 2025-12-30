@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Car Race Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="road"></div>
+        <div id="score">SCORE: 0</div>
+        <div id="pauseButton">PAUSE</div>
+
+        <div class="start-screen">
+            <h1>Car Race Game</h1>
+            <p>Use 'A' (left), 'D' (right), or arrow keys to move your car horizontally.</p>
+            <p>Hold 'W' or 'Up Arrow' to accelerate forward.</p>
+            <p>Hold 'S' or 'Down Arrow' to slow down your forward speed.</p>
+            <p>Release 'W' or 'Up Arrow' to stop your forward movement!</p>
+            <p>The road and other cars will keep moving!</p>
+            <p>Press 'Esc' or click PAUSE to pause the game.</p>
+            <p>Avoid hitting other cars!</p>
+            <button id="startButton">START GAME</button>
+        </div>
+
+        <div class="game-over-screen" style="display: none;">
+            <h1>GAME OVER!</h1>
+            <p>Your Final Score: <span id="finalScore">0</span></p>
+            <button id="restartButton">PLAY AGAIN</button>
+        </div>
+
+        <div class="pause-screen" style="display: none;">
+            <h1>PAUSED</h1>
+            <p>Press 'Esc' or click to resume.</p>
+            <button id="resumeButton">RESUME</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
